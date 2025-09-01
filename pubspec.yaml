@@ -1,0 +1,52 @@
+name: habit_tracker
+description: A Flutter habit tracking app with motivational quotes
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+
+  # Firebase
+  firebase_core: 4.0.0
+  firebase_auth: 6.0.1
+  cloud_firestore: 6.0.0
+
+  # Navigation
+  go_router: ^16.1.0
+
+  # UI
+  google_fonts: ^6.1.0
+
+  # Storage
+  shared_preferences: ^2.2.2
+
+  # HTTP
+  dio: ^5.4.0
+  http: ^1.1.0
+
+  # Date formatting
+  intl: ^0.20.2
+  firebase_storage: 13.0.0
+  firebase_messaging: 16.0.0
+  
+  # Charts
+  fl_chart: ^0.68.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+dependency_overrides:
+  firebase_auth: ^6.0.1
+
+
+
+
+flutter:
+  uses-material-design: true
